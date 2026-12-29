@@ -1,0 +1,13 @@
+# Python
+__pycache__/
+*.pyc
+# OS/editor
+.DS_Store
+.idea/
+.vscode/
+# Local MCP overrides and secrets (templates are *.json.example)
+.mcp.json
+.env
+*.keystore
+# Generated projects / downloads
+browser_downloads/

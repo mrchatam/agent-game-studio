@@ -1,0 +1,14 @@
+{
+  "_comment": "TEMPLATE. Build community bridges from source if packaged releases lag security fixes. Always scan engine output for SCRIPT ERROR; exit code 0 is not proof of success.",
+  "mcpServers": {
+    "godot": {
+      "command": "REPLACE_WITH_GODOT_BRIDGE_COMMAND",
+      "args": [
+        "--read-only"
+      ],
+      "env": {
+        "GODOT_MCP_READ_ONLY": "1"
+      }
+    }
+  }
+}

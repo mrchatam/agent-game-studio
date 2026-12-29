@@ -1,0 +1,14 @@
+{
+  "_comment": "TEMPLATE. Prefer `unity command`/`unity eval` CLI from shell-capable agents. Filter tools aggressively; unfiltered servers flood context. Verify current Unity CLI flags.",
+  "mcpServers": {
+    "unity": {
+      "command": "unity",
+      "args": [
+        "mcp",
+        "--tools",
+        "scene_*,test_*,console_*"
+      ],
+      "env": {}
+    }
+  }
+}

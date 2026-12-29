@@ -1,0 +1,12 @@
+{
+  "_comment": "TEMPLATE. Wire only during 3D cleanup/retopo/scale-audit sessions. Mandate multi-angle + wireframe visual verification of generated geometry.",
+  "mcpServers": {
+    "blender": {
+      "command": "uvx",
+      "args": [
+        "mcp-for-blender"
+      ],
+      "env": {}
+    }
+  }
+}

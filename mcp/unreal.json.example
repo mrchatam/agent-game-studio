@@ -1,0 +1,14 @@
+{
+  "_comment": "TEMPLATE. Localhost only, no auth layer assumed: arbitrary-exec tools inherit OS privileges. Use lean/filtered toolsets; never hand-edit .uasset/.umap files. Verify current bridge docs.",
+  "mcpServers": {
+    "unreal": {
+      "command": "REPLACE_WITH_UNREAL_BRIDGE_COMMAND",
+      "args": [
+        "--lean",
+        "--host",
+        "127.0.0.1"
+      ],
+      "env": {}
+    }
+  }
+}

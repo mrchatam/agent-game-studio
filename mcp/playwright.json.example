@@ -1,0 +1,15 @@
+{
+  "_comment": "TEMPLATE. Pair with a window-level game-state telemetry hook for canvas games. Use for iteration/evidence, never as an unreviewed self-grading release gate. Pin versions in real use.",
+  "mcpServers": {
+    "playwright": {
+      "command": "npx",
+      "args": [
+        "@playwright/mcp@latest",
+        "--isolated",
+        "--vision",
+        "auto"
+      ],
+      "env": {}
+    }
+  }
+}
