@@ -90,5 +90,9 @@ starting points to tune in hand.
   late.
 - Every added mechanic must name its teaching moment and budget cost, or it
   waits (AGENTS.md §4).
+- This catalog is about why a session is fun. Why a player returns tomorrow
+  is the retention layer — see `skills/retention-tactics/SKILL.md`, which
+  cross-references the eight mechanics that appear in both catalogs and
+  states the ethical line for each retention tactic.
 
 Governed by `AGENTS.md` in this kit: budgets before systems, single writer + isolated evaluator, verify the exact deliverable, human approval for outward actions.

@@ -5,6 +5,12 @@ Keep a Changelog; versions are kit versions, not game versions.
 
 ## [Unreleased]
 
+### Added
+- `retention-tactics` skill: 20 retention tactics (paraphrased with
+  attribution) each with its honest implementation, ethical line, and
+  trust limit; cross-referenced from `monetization-and-ethics` and
+  `game-design-mechanics`. Skill count 16 → 17.
+
 ## [0.1.0] - 2026-12-30
 
 ### Added

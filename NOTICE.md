@@ -15,6 +15,14 @@ examples authored for this kit. Copyright (c) 2026 Ali Mahmoudnia.
   No card text is reproduced verbatim and no card images are included. The
   cards remain their author's work; this repository grants no rights over
   them. See `research/mechanics-source.md`.
+- **Jacob Rodri's retention-tactic cards.** The 20-tactic catalog in
+  `skills/retention-tactics/SKILL.md` is paraphrased in our own words from
+  cards published by Jacob Rodri (@jacobrodri_) on X:
+  https://x.com/jacobrodri_/status/2138278370404094235
+  No card text or implementation prompts are reproduced verbatim and no
+  card images are included. The cards remain their author's work; this
+  repository grants no rights over them. See
+  `research/retention-source.md`.
 - **Research handbook.** Parts of this kit synthesize a research handbook,
   *Modern Game Craft and Agentic Production*, supplied as working notes.
   The handbook text is not reproduced; its claims are summarized and its

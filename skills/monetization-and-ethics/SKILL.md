@@ -29,6 +29,7 @@ description: Design monetization and retention that respect players and current 
 6. Regulation is a moving target: loot-box age ratings, regional bans for minors, and fairness legislation have tightened across the EU, Brazil, Australia, and US enforcement in recent years per research notes. Verify current rules per region/platform before designing the store; architect a transparent single-currency store early.
 7. AI disclosure honesty: disclose player-facing generated content as the platform requires; quality-floor shipped assets; players punish visible carelessness.
 8. Audit with checklists/game-feel-retention-audit.md items 21–24 and templates/asset-ledger.md before ship.
+9. For specific retention systems (streaks, timers, passes, collections, social pull), use `skills/retention-tactics/SKILL.md`: each tactic's honest version, ethical line, and trust limit. This skill's ban list outranks any tactic there.
 
 ## Outputs
 
