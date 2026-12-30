@@ -6,6 +6,16 @@ Keep a Changelog; versions are kit versions, not game versions.
 ## [Unreleased]
 
 ### Added
+- `vocabulary-audit` skill: evidence-graded HAVE/PARTIAL/MISSING/N/A
+  breadth scan against a ~300-term industry vocabulary (selection after
+  Ziwen/@ziwenxu_, MIT z-stack skill; attributed), cross-referenced with
+  the 50-point audit as depth score. Skill count 17 → 18.
+- Game-feel starting-constants table and missing techniques in
+  `game-feel-and-juice` (layered impact sound, ghost health bar,
+  animation cancels, attack slots, fair offscreen attacks, magnetism,
+  camera look-ahead, teach/test/twist), juice-dosage evidence, and a
+  toggle-off ship checklist; numbers paraphrased with attribution from
+  Sulat AI & Tech News (2026-12-30).
 - `retention-tactics` skill: 20 retention tactics (paraphrased with
   attribution) each with its honest implementation, ethical line, and
   trust limit; cross-referenced from `monetization-and-ethics` and

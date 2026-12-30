@@ -34,7 +34,7 @@ Read in this order, then start work:
    starting a game. It sequences concept, budgets, prototype, and the first
    approval packet.
 3. The one or two skills in [`skills/`](skills/) that match the current task
-   (each skill says when to use it). Do not load all seventeen; load on demand.
+   (each skill says when to use it). Do not load all eighteen; load on demand.
 4. [`checklists/game-feel-retention-audit.md`](checklists/game-feel-retention-audit.md)
    before calling anything a vertical slice, demo, or launch candidate.
 5. [`research/handbook-notes.md`](research/handbook-notes.md) — provenance of
@@ -59,7 +59,7 @@ python3 -m unittest discover -s tools/tests -v
 | Path | What it contains |
 | --- | --- |
 | [`AGENTS.md`](AGENTS.md) | Studio operating system: roles, authority, budgets, gates, done, verification, ethics, security |
-| [`skills/`](skills/) | 17 portable `SKILL.md` playbooks (design, retention, production, engines, art/audio, narrative, feel, QA, performance, Steam, monetization, accessibility, compliance) |
+| [`skills/`](skills/) | 18 portable `SKILL.md` playbooks (design, retention, production, engines, art/audio, narrative, feel, vocabulary audit, QA, performance, Steam, monetization, accessibility, compliance) |
 | [`playbooks/`](playbooks/) | Lifecycle playbooks: kickoff → vertical slice → demo/Next Fest → launch week → live ops → postmortem |
 | [`templates/`](templates/) | Fill-in documents: GDD, pitch, slice plan, decision log, asset ledger, playtest/bug reports, risk register, launch plan, wishlist worksheet, postmortem, screenshot-approval packet |
 | [`checklists/`](checklists/) | 50-point game-feel/retention audit, pre-launch, store-page, accessibility, release-compliance checklists |

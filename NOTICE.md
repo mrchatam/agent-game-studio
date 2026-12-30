@@ -23,6 +23,21 @@ examples authored for this kit. Copyright (c) 2026 Ali Mahmoudnia.
   card images are included. The cards remain their author's work; this
   repository grants no rights over them. See
   `research/retention-source.md`.
+- **Sulat game-feel article.** The starting constants and several
+  techniques in `skills/game-feel-and-juice/SKILL.md` are paraphrased in
+  our own words from "20 game design tricks for better game feel", Sulat
+  AI & Tech News, 2026-12-30:
+  https://news.sulat.com/2026/12/30/game-feel-tricks/
+  No article text is reproduced verbatim and no demo code is included.
+  The article remains its author's work; this repository grants no
+  rights over it. See `research/game-feel-source.md`.
+- **Ziwen's game-dev vocabulary.** The term lists and audit pattern in
+  `skills/vocabulary-audit/SKILL.md` derive from Ziwen (@ziwenxu_)'s
+  vocabulary (X, 2026-12-05), published as the MIT-licensed `game-audit`
+  skill in https://github.com/duolahypercho/z-stack — reused with
+  attribution under that licence. Terms are standard industry labels;
+  selection/arrangement is Ziwen's. See
+  `research/vocabulary-source.md`.
 - **Research handbook.** Parts of this kit synthesize a research handbook,
   *Modern Game Craft and Agentic Production*, supplied as working notes.
   The handbook text is not reproduced; its claims are summarized and its
