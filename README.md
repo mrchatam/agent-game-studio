@@ -64,7 +64,7 @@ python3 -m unittest discover -s tools/tests -v
 | [`templates/`](templates/) | Fill-in documents: GDD, pitch, slice plan, decision log, asset ledger, playtest/bug reports, risk register, launch plan, wishlist worksheet, postmortem, screenshot-approval packet |
 | [`checklists/`](checklists/) | 50-point game-feel/retention audit, pre-launch, store-page, accessibility, release-compliance checklists |
 | [`tools/`](tools/) | Stdlib-only Python: `validate_repo.py`, `scaffold_game.py`, `audit_score.py`, `wishlist_math.py`, plus tests |
-| [`examples/`](examples/) | A worked example mapping 20 mechanics onto a browser dungeon crawler |
+| [`examples/`](examples/) | Worked examples: 20 mechanics mapped onto a browser dungeon crawler, and that game's three-audit fix loop (32 → 30 → 34) |
 | [`research/`](research/) | Source notes, provenance, verification flags, references |
 | [`mcp/`](mcp/) | Example MCP bridge configs per engine (templates only, with safety warnings) |
 
